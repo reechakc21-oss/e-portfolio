@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reecha K C | Personal Support Worker</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body class="bg-stone-50 text-stone-800 antialiased">
+
+  <!-- ─── Navigation ─── -->
+  <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-500">
+    <div class="max-w-6xl mx-auto px-6 py-5 flex items-center justify-between">
+      <a href="#hero" class="nav-logo font-mono text-sm tracking-[0.25em] uppercase text-teal-700 opacity-0 translate-y-[-10px] transition-all duration-700">RKC</a>
+      <ul class="hidden md:flex gap-8">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#certificates" class="nav-link">Certificates</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <button id="mobile-menu-btn" class="md:hidden flex flex-col gap-1.5 p-1" aria-label="Menu">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+    </div>
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden md:hidden bg-white/95 backdrop-blur border-t border-stone-200 px-6 py-4 space-y-3">
+      <a href="#about" class="mobile-nav-link">About</a>
+      <a href="#experience" class="mobile-nav-link">Experience</a>
+      <a href="#education" class="mobile-nav-link">Education</a>
+      <a href="#certificates" class="mobile-nav-link">Certificates</a>
+      <a href="#contact" class="mobile-nav-link">Contact</a>
+    </div>
+  </nav>
+
+  <!-- ─── Hero ─── -->
+  <section id="hero" class="relative min-h-screen flex items-center overflow-hidden">
+    <div class="hero-bg-grain"></div>
+    <div class="hero-orb hero-orb-1"></div>
+    <div class="hero-orb hero-orb-2"></div>
+    <div class="max-w-6xl mx-auto px-6 pt-24 pb-16 w-full relative z-10">
+      <div class="grid md:grid-cols-2 gap-16 items-center">
+        <div>
+          <p class="hero-eyebrow">Personal Support Worker</p>
+          <h1 class="hero-name">Reecha<br><em>K C</em></h1>
+          <div class="hero-tags">
+            <span class="tag">Client-Centered Care</span>
+            <span class="tag">Cultural Sensitivity</span>
+            <span class="tag">Critical Thinker</span>
+          </div>
+          <p class="hero-sub mt-6">
+            Compassionate PSW graduate with hands-on clinical placement experience — committed to person-centered, dignified care.
+          </p>
+          <div class="flex gap-4 mt-10 flex-wrap">
+            <a href="#contact" class="btn-primary">Get in Touch</a>
+            <a href="#experience" class="btn-ghost">View Experience</a>
+          </div>
+        </div>
+        <div class="relative hidden md:flex justify-center items-center">
+          <div class="hero-card-float">
+            <div class="hero-card">
+              <div class="hero-card-icon">🩺</div>
+              <p class="font-semibold text-teal-800 text-lg">PSW Certificate</p>
+              <p class="text-sm text-stone-500 mt-1">Centennial College · 2025–2026</p>
+            </div>
+            <div class="hero-card" style="animation-delay:.3s">
+              <div class="hero-card-icon">💙</div>
+              <p class="font-semibold text-teal-800 text-lg">CPR / First Aid</p>
+              <p class="text-sm text-stone-500 mt-1">HCP Level · Certified</p>
+            </div>
+            <div class="hero-card" style="animation-delay:.6s">
+              <div class="hero-card-icon">🌍</div>
+              <p class="font-semibold text-teal-800 text-lg">Multilingual</p>
+              <p class="text-sm text-stone-500 mt-1">Nepali · English</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-scroll-hint">
+        <span>Scroll</span>
+        <div class="scroll-line"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── About / Highlights ─── -->
+  <section id="about" class="section-pad bg-white">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="section-header reveal">
+        <span class="section-label">Profile</span>
+        <h2 class="section-title">Highlight Qualifications</h2>
+      </div>
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 mt-12">
+        <div class="qual-card reveal" style="--d:.05s">
+          <div class="qual-icon">🎓</div>
+          <p>Graduate of the <strong>PSW Certificate</strong> at Centennial College with working experience in long-term care.</p>
+        </div>
+        <div class="qual-card reveal" style="--d:.1s">
+          <div class="qual-icon">🤝</div>
+          <p>Compassionate and dedicated PSW with hands-on clinical placement providing <strong>safe, person-centered care</strong>.</p>
+        </div>
+        <div class="qual-card reveal" style="--d:.15s">
+          <div class="qual-icon">♿</div>
+          <p>Skilled in assisting with <strong>ADLs</strong>, supporting mobility, and maintaining client dignity at all times.</p>
+        </div>
+        <div class="qual-card reveal" style="--d:.2s">
+          <div class="qual-icon">💬</div>
+          <p>Strong <strong>communication, empathy</strong>, and problem-solving abilities across home-care, childcare &amp; customer service.</p>
+        </div>
+        <div class="qual-card reveal" style="--d:.25s">
+          <div class="qual-icon">❤️‍🩹</div>
+          <p>Valid <strong>CPR / First Aid — HCP Level</strong> certified, prepared for emergency response in any care setting.</p>
+        </div>
+        <div class="qual-card reveal" style="--d:.3s">
+          <div class="qual-icon">🌐</div>
+          <p>Culturally competent care provider fluent in <strong>Nepali &amp; English</strong>, connecting across diverse communities.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── Experience ─── -->
+  <section id="experience" class="section-pad bg-stone-50">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="section-header reveal">
+        <span class="section-label">Work History</span>
+        <h2 class="section-title">Experience</h2>
+      </div>
+
+      <div class="timeline mt-14">
+
+        <!-- PSW Placement -->
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div>
+                <h3 class="timeline-role">Student Personal Support Worker</h3>
+                <p class="timeline-org">Centennial College Placement · Toronto, ON</p>
+              </div>
+              <span class="timeline-badge">Volunteer</span>
+            </div>
+            <p class="timeline-date">January 2026 – April 2026</p>
+            <ul class="timeline-bullets">
+              <li>Assisted residents with ADLs including bathing, grooming, toileting, dressing, and feeding.</li>
+              <li>Supported mobility and safe transfers using gait belts and mobility devices.</li>
+              <li>Provided compassionate, person-centred and culturally sensitive care.</li>
+              <li>Observed and reported changes in residents' conditions to nursing staff.</li>
+              <li>Followed IPAC protocols to maintain a safe, clean environment.</li>
+              <li>Built positive relationships with residents through empathy and patience.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Home Support -->
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div>
+                <h3 class="timeline-role">Home Support Worker</h3>
+                <p class="timeline-org">The Nestor Family · Oshawa / Toronto, ON</p>
+              </div>
+              <span class="timeline-badge current">Current</span>
+            </div>
+            <p class="timeline-date">December 2024 – Present</p>
+            <ul class="timeline-bullets">
+              <li>Provide in-home support including childcare, meal preparation, and light housekeeping.</li>
+              <li>Maintain a safe, clean, and nurturing environment for the family.</li>
+              <li>Support daily routines and promote emotional well-being.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Autism Childcare -->
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div>
+                <h3 class="timeline-role">Childcare Provider — Child with Autism</h3>
+                <p class="timeline-org">Lim Family · Toronto, ON</p>
+              </div>
+            </div>
+            <p class="timeline-date">July 2024 – September 2024</p>
+            <ul class="timeline-bullets">
+              <li>Cared for a 7-year-old child with autism, ensuring emotional and physical safety.</li>
+              <li>Assisted with hygiene, feeding, sensory-based activities, and structured routines.</li>
+              <li>Used calm communication, patience, and positive reinforcement strategies.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Volunteer Accounting -->
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div>
+                <h3 class="timeline-role">Accounting Manager</h3>
+                <p class="timeline-org">Amar English Secondary School · Nepal</p>
+              </div>
+              <span class="timeline-badge">Volunteer</span>
+            </div>
+            <p class="timeline-date">March 2019 – December 2021</p>
+            <ul class="timeline-bullets">
+              <li>Maintained financial records and managed account documentation.</li>
+              <li>Strengthened organizational and communication skills.</li>
+              <li>Ensured timely completion of administrative and financial tasks.</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── Education ─── -->
+  <section id="education" class="section-pad bg-white">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="section-header reveal">
+        <span class="section-label">Academic Background</span>
+        <h2 class="section-title">Education</h2>
+      </div>
+      <div class="grid md:grid-cols-2 gap-6 mt-12">
+
+        <div class="edu-card reveal">
+          <div class="edu-icon">🏥</div>
+          <div>
+            <h3 class="edu-title">Personal Support Worker Certificate</h3>
+            <p class="edu-org">Centennial College · Toronto, ON</p>
+            <p class="edu-year">2025 – 2026</p>
+            <span class="edu-badge">In Progress</span>
+          </div>
+        </div>
+
+        <div class="edu-card reveal" style="--d:.1s">
+          <div class="edu-icon">🗂️</div>
+          <div>
+            <h3 class="edu-title">Office Administration – General</h3>
+            <p class="edu-org">Centennial College · Toronto, ON</p>
+            <p class="edu-year">2024 – 2025</p>
+          </div>
+        </div>
+
+        <div class="edu-card reveal" style="--d:.2s">
+          <div class="edu-icon">❤️</div>
+          <div>
+            <h3 class="edu-title">First Aid and CPR — HCP Level</h3>
+            <p class="edu-org">Lifesaver 101 First Aid and CPR Training Inc. · Toronto, ON</p>
+            <span class="edu-badge certified">Certified</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── Certificates ─── -->
+  <section id="certificates" class="section-pad bg-stone-50">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="section-header reveal">
+        <span class="section-label">Credentials</span>
+        <h2 class="section-title">Certificates</h2>
+      </div>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-12">
+
+        <a href="assets/certificates/CPR_BLS_Standard_First_Aid.pdf" target="_blank" class="cert-card reveal">
+          <div class="cert-icon">❤️‍🔥</div>
+          <h3 class="cert-name">CPR (BLS) + Standard First Aid</h3>
+          <p class="cert-sub">Lifesaver 101 · HCP Level</p>
+          <span class="cert-view">View Certificate →</span>
+        </a>
+
+        <a href="assets/certificates/Maskfit_Certificate.pdf" target="_blank" class="cert-card reveal" style="--d:.08s">
+          <div class="cert-icon">🩺</div>
+          <h3 class="cert-name">Mask Fit Certificate</h3>
+          <p class="cert-sub">Respiratory Protection Training</p>
+          <span class="cert-view">View Certificate →</span>
+        </a>
+
+        <a href="assets/certificates/Dementia_Foundation_Certificate.pdf" target="_blank" class="cert-card reveal" style="--d:.16s">
+          <div class="cert-icon">🧠</div>
+          <h3 class="cert-name">Dementia Foundation Certificate</h3>
+          <p class="cert-sub">Alzheimer & Dementia Care</p>
+          <span class="cert-view">View Certificate →</span>
+        </a>
+
+        <a href="assets/certificates/Food_Handler_Certificate.pdf" target="_blank" class="cert-card reveal" style="--d:.24s">
+          <div class="cert-icon">🍽️</div>
+          <h3 class="cert-name">Food Handler Certificate</h3>
+          <p class="cert-sub">Safe Food Handling Standards</p>
+          <span class="cert-view">View Certificate →</span>
+        </a>
+
+      </div>
+      <p class="text-center text-sm text-stone-400 mt-8 reveal">* Click any card to view the certificate PDF</p>
+    </div>
+  </section>
+
+  <!-- ─── Languages ─── -->
+  <section class="section-pad bg-white">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="section-header reveal">
+        <span class="section-label">Communication</span>
+        <h2 class="section-title">Languages</h2>
+      </div>
+      <div class="flex flex-wrap gap-5 mt-10 justify-center">
+        <div class="lang-pill reveal">
+          <span class="text-2xl">🇳🇵</span>
+          <div>
+            <p class="font-semibold">Nepali</p>
+            <p class="text-xs text-stone-400">Mother Tongue</p>
+          </div>
+        </div>
+        <div class="lang-pill reveal" style="--d:.1s">
+          <span class="text-2xl">🇨🇦</span>
+          <div>
+            <p class="font-semibold">English</p>
+            <p class="text-xs text-stone-400">Fluent</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── Contact Form ─── -->
+  <section id="contact" class="section-pad bg-stone-900 text-white relative overflow-hidden">
+    <div class="contact-orb"></div>
+    <div class="max-w-3xl mx-auto px-6 relative z-10">
+      <div class="section-header reveal">
+        <span class="section-label text-teal-400">Let's Connect</span>
+        <h2 class="section-title text-white">Contact Me</h2>
+      </div>
+
+      <!-- Contact Info Row -->
+      <div class="grid sm:grid-cols-3 gap-5 mt-10 mb-12 reveal">
+        <a href="tel:4376610641" class="contact-info-card">
+          <span class="text-xl">📞</span>
+          <div>
+            <p class="text-xs text-stone-400 uppercase tracking-wider">Phone</p>
+            <p class="text-sm font-medium">437-661-0641</p>
+          </div>
+        </a>
+        <a href="mailto:reechakc21@gmail.com" class="contact-info-card">
+          <span class="text-xl">✉️</span>
+          <div>
+            <p class="text-xs text-stone-400 uppercase tracking-wider">Email</p>
+            <p class="text-sm font-medium">reechakc21@gmail.com</p>
+          </div>
+        </a>
+        <div class="contact-info-card">
+          <span class="text-xl">📍</span>
+          <div>
+            <p class="text-xs text-stone-400 uppercase tracking-wider">Location</p>
+            <p class="text-sm font-medium">Ajax, ON · L1S 6S1</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Form -->
+      <form id="contact-form" class="space-y-5 reveal" novalidate>
+        <div class="grid sm:grid-cols-2 gap-5">
+          <div class="form-group">
+            <label for="name" class="form-label">Full Name <span class="text-teal-400">*</span></label>
+            <input type="text" id="name" name="name" class="form-input" placeholder="Your name" required />
+            <span class="form-error" id="name-error"></span>
+          </div>
+          <div class="form-group">
+            <label for="email" class="form-label">Email Address <span class="text-teal-400">*</span></label>
+            <input type="email" id="email" name="email" class="form-input" placeholder="you@example.com" required />
+            <span class="form-error" id="email-error"></span>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="subject" class="form-label">Subject <span class="text-teal-400">*</span></label>
+          <input type="text" id="subject" name="subject" class="form-input" placeholder="How can I help you?" required />
+          <span class="form-error" id="subject-error"></span>
+        </div>
+        <div class="form-group">
+          <label for="message" class="form-label">Message <span class="text-teal-400">*</span></label>
+          <textarea id="message" name="message" rows="5" class="form-input resize-none" placeholder="Write your message here…" required></textarea>
+          <span class="form-error" id="message-error"></span>
+        </div>
+        <button type="submit" id="submit-btn" class="form-submit w-full">
+          <span id="btn-text">Send Message</span>
+          <span id="btn-spinner" class="hidden">⏳ Sending…</span>
+        </button>
+        <div id="form-success" class="hidden success-banner">
+          ✅ Thank you! Your message has been sent. I'll be in touch soon.
+        </div>
+        <div id="form-error-global" class="hidden error-banner">
+          ⚠️ Something went wrong. Please try again or email me directly.
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- ─── Footer ─── -->
+  <footer class="bg-stone-950 text-stone-500 text-center py-6 text-sm">
+    <p>© <span id="year"></span> Reecha K C · Personal Support Worker · Ajax, ON</p>
+  </footer>
+
+  <script src="assets/scripts.js"></script>
+</body>
+</html>

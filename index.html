@@ -3,41 +3,33 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Reecha K C | Personal Support Worker</title>
+  <title>Reecha K C | PSW E-Portfolio</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/styles.css" />
 </head>
 <body class="bg-stone-50 text-stone-800 antialiased">
 
-  <!-- ─── Navigation ─── -->
-  <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-500">
+  <!-- Navigation -->
+  <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-500 bg-white/90 backdrop-blur border-b border-stone-200">
     <div class="max-w-6xl mx-auto px-6 py-5 flex items-center justify-between">
-      <a href="#hero" class="nav-logo font-mono text-sm tracking-[0.25em] uppercase text-teal-700 opacity-0 translate-y-[-10px] transition-all duration-700">RKC</a>
-      <ul class="hidden md:flex gap-8">
-        <li><a href="#about" class="nav-link">About</a></li>
+      <a href="#hero" class="nav-logo font-mono text-sm tracking-[0.25em] uppercase text-teal-700">RKC</a>
+      <ul class="hidden md:flex gap-6 text-sm">
+        <li><a href="#toc" class="nav-link">Contents</a></li>
+        <li><a href="#originality" class="nav-link">Originality</a></li>
+        <li><a href="#philosophy" class="nav-link">Philosophy</a></li>
+        <li><a href="#goals" class="nav-link">Goals</a></li>
         <li><a href="#experience" class="nav-link">Experience</a></li>
         <li><a href="#education" class="nav-link">Education</a></li>
         <li><a href="#certificates" class="nav-link">Certificates</a></li>
+        <li><a href="#academic-plan" class="nav-link">Plan of Study</a></li>
+        <li><a href="#references" class="nav-link">References</a></li>
         <li><a href="#contact" class="nav-link">Contact</a></li>
       </ul>
-      <button id="mobile-menu-btn" class="md:hidden flex flex-col gap-1.5 p-1" aria-label="Menu">
-        <span class="hamburger-line"></span>
-        <span class="hamburger-line"></span>
-        <span class="hamburger-line"></span>
-      </button>
-    </div>
-    <!-- Mobile Menu -->
-    <div id="mobile-menu" class="hidden md:hidden bg-white/95 backdrop-blur border-t border-stone-200 px-6 py-4 space-y-3">
-      <a href="#about" class="mobile-nav-link">About</a>
-      <a href="#experience" class="mobile-nav-link">Experience</a>
-      <a href="#education" class="mobile-nav-link">Education</a>
-      <a href="#certificates" class="mobile-nav-link">Certificates</a>
-      <a href="#contact" class="mobile-nav-link">Contact</a>
     </div>
   </nav>
 
-  <!-- ─── Hero ─── -->
+  <!-- Hero -->
   <section id="hero" class="relative min-h-screen flex items-center overflow-hidden">
     <div class="hero-bg-grain"></div>
     <div class="hero-orb hero-orb-1"></div>
@@ -45,32 +37,32 @@
     <div class="max-w-6xl mx-auto px-6 pt-24 pb-16 w-full relative z-10">
       <div class="grid md:grid-cols-2 gap-16 items-center">
         <div>
-          <p class="hero-eyebrow">Personal Support Worker</p>
+          <p class="hero-eyebrow">Personal Support Worker E-Portfolio</p>
           <h1 class="hero-name">Reecha<br><em>K C</em></h1>
           <div class="hero-tags">
-            <span class="tag">Client-Centered Care</span>
+            <span class="tag">Compassionate Care</span>
+            <span class="tag">Client-Centered Support</span>
             <span class="tag">Cultural Sensitivity</span>
-            <span class="tag">Critical Thinker</span>
           </div>
           <p class="hero-sub mt-6">
-            Compassionate PSW graduate with hands-on clinical placement experience — committed to person-centered, dignified care.
+            Dedicated Personal Support Worker student with clinical placement experience, strong communication skills, and a passion for providing safe, respectful, and person-centered care.
           </p>
           <div class="flex gap-4 mt-10 flex-wrap">
             <a href="#contact" class="btn-primary">Get in Touch</a>
-            <a href="#experience" class="btn-ghost">View Experience</a>
+            <a href="#toc" class="btn-ghost">View Portfolio</a>
           </div>
         </div>
         <div class="relative hidden md:flex justify-center items-center">
           <div class="hero-card-float">
             <div class="hero-card">
               <div class="hero-card-icon">🩺</div>
-              <p class="font-semibold text-teal-800 text-lg">PSW Certificate</p>
-              <p class="text-sm text-stone-500 mt-1">Centennial College · 2025–2026</p>
+              <p class="font-semibold text-teal-800 text-lg">PSW Student</p>
+              <p class="text-sm text-stone-500 mt-1">Centennial College</p>
             </div>
             <div class="hero-card" style="animation-delay:.3s">
               <div class="hero-card-icon">💙</div>
               <p class="font-semibold text-teal-800 text-lg">CPR / First Aid</p>
-              <p class="text-sm text-stone-500 mt-1">HCP Level · Certified</p>
+              <p class="text-sm text-stone-500 mt-1">HCP Level</p>
             </div>
             <div class="hero-card" style="animation-delay:.6s">
               <div class="hero-card-icon">🌍</div>
@@ -80,61 +72,178 @@
           </div>
         </div>
       </div>
-      <div class="hero-scroll-hint">
-        <span>Scroll</span>
-        <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- Table of Contents -->
+  <section id="toc" class="section-pad bg-white">
+    <div class="max-w-5xl mx-auto px-6">
+      <div class="section-header">
+        <span class="section-label">Portfolio Guide</span>
+        <h2 class="section-title">Table of Contents</h2>
+      </div>
+      <div class="grid md:grid-cols-2 gap-4 mt-10">
+        <a href="#originality" class="qual-card">1. Statement of Originality and Confidentiality</a>
+        <a href="#philosophy" class="qual-card">2. Work Philosophy</a>
+        <a href="#goals" class="qual-card">3. Career Goals</a>
+        <a href="#resume" class="qual-card">4. Resume and Cover Letter</a>
+        <a href="#work-samples" class="qual-card">5. Work Samples</a>
+        <a href="#experience" class="qual-card">6. Work Experience</a>
+        <a href="#education" class="qual-card">7. Education</a>
+        <a href="#certificates" class="qual-card">8. Certifications and Awards</a>
+        <a href="#academic-plan" class="qual-card">9. Academic Plan of Study</a>
+        <a href="#references" class="qual-card">10. References</a>
+        <a href="#global-citizenship" class="qual-card">11. Global Citizenship</a>
+        <a href="#contact" class="qual-card">12. Contact Information</a>
       </div>
     </div>
   </section>
 
-  <!-- ─── About / Highlights ─── -->
+  <!-- Statement of Originality -->
+  <section id="originality" class="section-pad bg-stone-50">
+    <div class="max-w-5xl mx-auto px-6">
+      <div class="section-header">
+        <span class="section-label">Authenticity</span>
+        <h2 class="section-title">Statement of Originality and Confidentiality</h2>
+      </div>
+      <div class="mt-8 bg-white rounded-2xl shadow-sm p-8">
+        <p class="leading-8 text-stone-700">
+          I declare that this e-portfolio is my own original work and has been created to present my knowledge, skills, learning experiences, and professional growth as a Personal Support Worker student. All information included in this portfolio reflects my personal academic and clinical experiences unless otherwise stated. This portfolio is confidential and intended only for educational and professional review. Any personal information, placement details, and supporting documents included are shared respectfully and for evaluation purposes only.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Work Philosophy -->
+  <section id="philosophy" class="section-pad bg-white">
+    <div class="max-w-5xl mx-auto px-6">
+      <div class="section-header">
+        <span class="section-label">Professional Identity</span>
+        <h2 class="section-title">Work Philosophy</h2>
+      </div>
+      <div class="mt-8 bg-stone-50 rounded-2xl shadow-sm p-8">
+        <p class="leading-8 text-stone-700">
+          My work philosophy as a Personal Support Worker is based on compassion, dignity, respect, and safety. I believe that every client deserves person-centered care that values their independence, culture, privacy, and emotional well-being. As a PSW, I aim to support clients with patience, empathy, and professionalism while building trusting relationships with them and their families. I believe in providing care that not only meets physical needs but also supports comfort, confidence, and quality of life.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Career Goals -->
+  <section id="goals" class="section-pad bg-stone-50">
+    <div class="max-w-5xl mx-auto px-6">
+      <div class="section-header">
+        <span class="section-label">Future Direction</span>
+        <h2 class="section-title">Career Goals</h2>
+      </div>
+      <div class="mt-8 bg-white rounded-2xl shadow-sm p-8">
+        <p class="leading-8 text-stone-700">
+          Over the next two to five years, my goal is to work as a Personal Support Worker in a healthcare setting where I can continue to improve my clinical skills and provide high-quality care to clients. I would like to gain more experience in long-term care, community care, or hospital support services. I also want to continue developing my communication, critical thinking, and caregiving skills so I can become a strong and dependable healthcare professional. In the future, I hope to keep learning and growing within the healthcare field.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Resume and Cover Letter -->
+  <section id="resume" class="section-pad bg-white">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="section-header">
+        <span class="section-label">Job Readiness</span>
+        <h2 class="section-title">Resume and Cover Letter</h2>
+      </div>
+      <div class="grid md:grid-cols-2 gap-6 mt-10">
+        <a href="assets/documents/Reecha_KC_Resume.pdf" target="_blank" class="cert-card">
+          <div class="cert-icon">📄</div>
+          <h3 class="cert-name">Resume</h3>
+          <p class="cert-sub">Professional resume for PSW employment</p>
+          <span class="cert-view">View Resume →</span>
+        </a>
+        <a href="assets/documents/Reecha_KC_Cover_Letter.pdf" target="_blank" class="cert-card">
+          <div class="cert-icon">✉️</div>
+          <h3 class="cert-name">Cover Letter</h3>
+          <p class="cert-sub">Cover letter tailored for PSW positions</p>
+          <span class="cert-view">View Cover Letter →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Work Samples -->
+  <section id="work-samples" class="section-pad bg-stone-50">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="section-header">
+        <span class="section-label">Evidence of Learning</span>
+        <h2 class="section-title">Work Samples</h2>
+      </div>
+      <div class="grid md:grid-cols-3 gap-6 mt-10">
+        <a href="assets/documents/POP_Assignment.pdf" target="_blank" class="cert-card">
+          <div class="cert-icon">📝</div>
+          <h3 class="cert-name">POP Assignment</h3>
+          <p class="cert-sub">Peer practical work sample</p>
+          <span class="cert-view">View Document →</span>
+        </a>
+        <a href="assets/documents/Midterm_Evaluation.pdf" target="_blank" class="cert-card">
+          <div class="cert-icon">📋</div>
+          <h3 class="cert-name">Midterm Evaluation</h3>
+          <p class="cert-sub">Clinical/lab progress evaluation</p>
+          <span class="cert-view">View Document →</span>
+        </a>
+        <a href="assets/documents/Final_Evaluation.pdf" target="_blank" class="cert-card">
+          <div class="cert-icon">✅</div>
+          <h3 class="cert-name">Final Evaluation</h3>
+          <p class="cert-sub">Final clinical performance review</p>
+          <span class="cert-view">View Document →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Highlight Qualifications -->
   <section id="about" class="section-pad bg-white">
     <div class="max-w-6xl mx-auto px-6">
-      <div class="section-header reveal">
+      <div class="section-header">
         <span class="section-label">Profile</span>
         <h2 class="section-title">Highlight Qualifications</h2>
       </div>
       <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 mt-12">
-        <div class="qual-card reveal" style="--d:.05s">
+        <div class="qual-card">
           <div class="qual-icon">🎓</div>
-          <p>Graduate of the <strong>PSW Certificate</strong> at Centennial College with working experience in long-term care.</p>
+          <p>Personal Support Worker student at <strong>Centennial College</strong> with hands-on clinical placement experience.</p>
         </div>
-        <div class="qual-card reveal" style="--d:.1s">
+        <div class="qual-card">
           <div class="qual-icon">🤝</div>
-          <p>Compassionate and dedicated PSW with hands-on clinical placement providing <strong>safe, person-centered care</strong>.</p>
+          <p>Compassionate caregiver with a strong commitment to <strong>safe, person-centered care</strong>.</p>
         </div>
-        <div class="qual-card reveal" style="--d:.15s">
+        <div class="qual-card">
           <div class="qual-icon">♿</div>
-          <p>Skilled in assisting with <strong>ADLs</strong>, supporting mobility, and maintaining client dignity at all times.</p>
+          <p>Skilled in supporting <strong>ADLs, mobility, comfort, and dignity</strong> for clients.</p>
         </div>
-        <div class="qual-card reveal" style="--d:.2s">
+        <div class="qual-card">
           <div class="qual-icon">💬</div>
-          <p>Strong <strong>communication, empathy</strong>, and problem-solving abilities across home-care, childcare &amp; customer service.</p>
+          <p>Strong <strong>communication, empathy, and teamwork</strong> skills in both care and service environments.</p>
         </div>
-        <div class="qual-card reveal" style="--d:.25s">
+        <div class="qual-card">
           <div class="qual-icon">❤️‍🩹</div>
-          <p>Valid <strong>CPR / First Aid — HCP Level</strong> certified, prepared for emergency response in any care setting.</p>
+          <p>Certified in <strong>CPR / First Aid — HCP Level</strong> and prepared for emergency response.</p>
         </div>
-        <div class="qual-card reveal" style="--d:.3s">
+        <div class="qual-card">
           <div class="qual-icon">🌐</div>
-          <p>Culturally competent care provider fluent in <strong>Nepali &amp; English</strong>, connecting across diverse communities.</p>
+          <p>Fluent in <strong>Nepali and English</strong>, supporting culturally sensitive care.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ─── Experience ─── -->
+  <!-- Experience -->
   <section id="experience" class="section-pad bg-stone-50">
     <div class="max-w-6xl mx-auto px-6">
-      <div class="section-header reveal">
+      <div class="section-header">
         <span class="section-label">Work History</span>
         <h2 class="section-title">Experience</h2>
       </div>
 
       <div class="timeline mt-14">
-
-        <!-- PSW Placement -->
-        <div class="timeline-item reveal">
+        <div class="timeline-item">
           <div class="timeline-dot"></div>
           <div class="timeline-card">
             <div class="timeline-header">
@@ -142,22 +251,20 @@
                 <h3 class="timeline-role">Student Personal Support Worker</h3>
                 <p class="timeline-org">Centennial College Placement · Toronto, ON</p>
               </div>
-              <span class="timeline-badge">Volunteer</span>
+              <span class="timeline-badge">Placement</span>
             </div>
             <p class="timeline-date">January 2026 – April 2026</p>
             <ul class="timeline-bullets">
               <li>Assisted residents with ADLs including bathing, grooming, toileting, dressing, and feeding.</li>
               <li>Supported mobility and safe transfers using gait belts and mobility devices.</li>
-              <li>Provided compassionate, person-centred and culturally sensitive care.</li>
+              <li>Provided compassionate, person-centered, and culturally sensitive care.</li>
               <li>Observed and reported changes in residents' conditions to nursing staff.</li>
-              <li>Followed IPAC protocols to maintain a safe, clean environment.</li>
-              <li>Built positive relationships with residents through empathy and patience.</li>
+              <li>Followed IPAC protocols to maintain a safe and clean environment.</li>
             </ul>
           </div>
         </div>
 
-        <!-- Home Support -->
-        <div class="timeline-item reveal">
+        <div class="timeline-item">
           <div class="timeline-dot"></div>
           <div class="timeline-card">
             <div class="timeline-header">
@@ -170,14 +277,13 @@
             <p class="timeline-date">December 2024 – Present</p>
             <ul class="timeline-bullets">
               <li>Provide in-home support including childcare, meal preparation, and light housekeeping.</li>
-              <li>Maintain a safe, clean, and nurturing environment for the family.</li>
-              <li>Support daily routines and promote emotional well-being.</li>
+              <li>Maintain a safe, clean, and supportive environment.</li>
+              <li>Promote daily routine, comfort, and emotional well-being.</li>
             </ul>
           </div>
         </div>
 
-        <!-- Autism Childcare -->
-        <div class="timeline-item reveal">
+        <div class="timeline-item">
           <div class="timeline-dot"></div>
           <div class="timeline-card">
             <div class="timeline-header">
@@ -189,14 +295,13 @@
             <p class="timeline-date">July 2024 – September 2024</p>
             <ul class="timeline-bullets">
               <li>Cared for a 7-year-old child with autism, ensuring emotional and physical safety.</li>
-              <li>Assisted with hygiene, feeding, sensory-based activities, and structured routines.</li>
-              <li>Used calm communication, patience, and positive reinforcement strategies.</li>
+              <li>Assisted with hygiene, feeding, structured routines, and sensory-based activities.</li>
+              <li>Used calm communication, patience, and positive reinforcement.</li>
             </ul>
           </div>
         </div>
 
-        <!-- Volunteer Accounting -->
-        <div class="timeline-item reveal">
+        <div class="timeline-item">
           <div class="timeline-dot"></div>
           <div class="timeline-card">
             <div class="timeline-header">
@@ -204,31 +309,28 @@
                 <h3 class="timeline-role">Accounting Manager</h3>
                 <p class="timeline-org">Amar English Secondary School · Nepal</p>
               </div>
-              <span class="timeline-badge">Volunteer</span>
             </div>
             <p class="timeline-date">March 2019 – December 2021</p>
             <ul class="timeline-bullets">
-              <li>Maintained financial records and managed account documentation.</li>
-              <li>Strengthened organizational and communication skills.</li>
-              <li>Ensured timely completion of administrative and financial tasks.</li>
+              <li>Maintained financial records and managed documentation.</li>
+              <li>Strengthened organization, responsibility, and communication skills.</li>
+              <li>Completed administrative and financial tasks accurately and on time.</li>
             </ul>
           </div>
         </div>
-
       </div>
     </div>
   </section>
 
-  <!-- ─── Education ─── -->
+  <!-- Education -->
   <section id="education" class="section-pad bg-white">
     <div class="max-w-6xl mx-auto px-6">
-      <div class="section-header reveal">
+      <div class="section-header">
         <span class="section-label">Academic Background</span>
         <h2 class="section-title">Education</h2>
       </div>
       <div class="grid md:grid-cols-2 gap-6 mt-12">
-
-        <div class="edu-card reveal">
+        <div class="edu-card">
           <div class="edu-icon">🏥</div>
           <div>
             <h3 class="edu-title">Personal Support Worker Certificate</h3>
@@ -238,7 +340,7 @@
           </div>
         </div>
 
-        <div class="edu-card reveal" style="--d:.1s">
+        <div class="edu-card">
           <div class="edu-icon">🗂️</div>
           <div>
             <h3 class="edu-title">Office Administration – General</h3>
@@ -247,7 +349,7 @@
           </div>
         </div>
 
-        <div class="edu-card reveal" style="--d:.2s">
+        <div class="edu-card">
           <div class="edu-icon">❤️</div>
           <div>
             <h3 class="edu-title">First Aid and CPR — HCP Level</h3>
@@ -255,69 +357,143 @@
             <span class="edu-badge certified">Certified</span>
           </div>
         </div>
-
       </div>
     </div>
   </section>
 
-  <!-- ─── Certificates ─── -->
+  <!-- Certificates -->
   <section id="certificates" class="section-pad bg-stone-50">
     <div class="max-w-6xl mx-auto px-6">
-      <div class="section-header reveal">
+      <div class="section-header">
         <span class="section-label">Credentials</span>
-        <h2 class="section-title">Certificates</h2>
+        <h2 class="section-title">Certificates, Diplomas and Awards</h2>
       </div>
       <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-12">
-
-        <a href="assets/certificates/CPR_BLS_Standard_First_Aid.pdf" target="_blank" class="cert-card reveal">
+        <a href="assets/certificates/CPR_BLS_Standard_First_Aid.pdf" target="_blank" class="cert-card">
           <div class="cert-icon">❤️‍🔥</div>
           <h3 class="cert-name">CPR (BLS) + Standard First Aid</h3>
           <p class="cert-sub">Lifesaver 101 · HCP Level</p>
           <span class="cert-view">View Certificate →</span>
         </a>
 
-        <a href="assets/certificates/Maskfit_Certificate.pdf" target="_blank" class="cert-card reveal" style="--d:.08s">
+        <a href="assets/certificates/Maskfit_Certificate.pdf" target="_blank" class="cert-card">
           <div class="cert-icon">🩺</div>
           <h3 class="cert-name">Mask Fit Certificate</h3>
           <p class="cert-sub">Respiratory Protection Training</p>
           <span class="cert-view">View Certificate →</span>
         </a>
 
-        <a href="assets/certificates/Dementia_Foundation_Certificate.pdf" target="_blank" class="cert-card reveal" style="--d:.16s">
+        <a href="assets/certificates/Dementia_Foundation_Certificate.pdf" target="_blank" class="cert-card">
           <div class="cert-icon">🧠</div>
           <h3 class="cert-name">Dementia Foundation Certificate</h3>
           <p class="cert-sub">Alzheimer & Dementia Care</p>
           <span class="cert-view">View Certificate →</span>
         </a>
 
-        <a href="assets/certificates/Food_Handler_Certificate.pdf" target="_blank" class="cert-card reveal" style="--d:.24s">
+        <a href="assets/certificates/Food_Handler_Certificate.pdf" target="_blank" class="cert-card">
           <div class="cert-icon">🍽️</div>
           <h3 class="cert-name">Food Handler Certificate</h3>
           <p class="cert-sub">Safe Food Handling Standards</p>
           <span class="cert-view">View Certificate →</span>
         </a>
-
       </div>
-      <p class="text-center text-sm text-stone-400 mt-8 reveal">* Click any card to view the certificate PDF</p>
     </div>
   </section>
 
-  <!-- ─── Languages ─── -->
-  <section class="section-pad bg-white">
+  <!-- Academic Plan -->
+  <section id="academic-plan" class="section-pad bg-white">
     <div class="max-w-6xl mx-auto px-6">
-      <div class="section-header reveal">
+      <div class="section-header">
+        <span class="section-label">Learning Journey</span>
+        <h2 class="section-title">Academic Plan of Study</h2>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-8 mt-10">
+        <div class="bg-stone-50 rounded-2xl p-6 shadow-sm">
+          <h3 class="text-xl font-semibold text-teal-800 mb-4">Semester 1</h3>
+          <ul class="space-y-3 text-stone-700">
+            <li><strong>PSHS 100 – Anatomy:</strong> Study of the human body and body systems related to healthcare.</li>
+            <li><strong>PSHS 101 – Foundations of Personal Support Worker:</strong> Introduction to the PSW role, client care, ethics, and safety.</li>
+            <li><strong>PSHS 102 – Personal Support Communications:</strong> Development of communication skills used with clients, families, and healthcare teams.</li>
+            <li><strong>PSHS 103 – Developmental Changes & Alteration in Health:</strong> Focus on aging, growth, and common health changes affecting clients.</li>
+            <li><strong>PSHS 104 – Foundations of Mental Health:</strong> Introduction to mental health concepts and supportive approaches in care.</li>
+          </ul>
+        </div>
+
+        <div class="bg-stone-50 rounded-2xl p-6 shadow-sm">
+          <h3 class="text-xl font-semibold text-teal-800 mb-4">Semester 2</h3>
+          <ul class="space-y-3 text-stone-700">
+            <li><strong>PSHS 122 – Supporting Clients in Palliative Care:</strong> Care approaches for clients with life-limiting illness and end-of-life needs.</li>
+            <li><strong>PSHS 123 – Personal & Professional Growth:</strong> Focus on self-reflection, professionalism, and career development.</li>
+            <li><strong>PSHS 125 – Clinical Practice:</strong> Hands-on practice of PSW skills in lab and clinical settings.</li>
+            <li><strong>PSHS 126 – Community Placement:</strong> Practical experience providing support in community-based care environments.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- References -->
+  <section id="references" class="section-pad bg-stone-50">
+    <div class="max-w-5xl mx-auto px-6">
+      <div class="section-header">
+        <span class="section-label">Professional Contacts</span>
+        <h2 class="section-title">References</h2>
+      </div>
+      <div class="grid md:grid-cols-3 gap-6 mt-10">
+        <div class="qual-card">
+          <div class="qual-icon">👩‍🏫</div>
+          <p><strong>Reference 1</strong><br>Instructor / Clinical Supervisor<br>Phone: xxx-xxx-xxxx<br>Email: example1@email.com</p>
+        </div>
+        <div class="qual-card">
+          <div class="qual-icon">🏡</div>
+          <p><strong>Reference 2</strong><br>Employer / Family Supervisor<br>Phone: xxx-xxx-xxxx<br>Email: example2@email.com</p>
+        </div>
+        <div class="qual-card">
+          <div class="qual-icon">💼</div>
+          <p><strong>Reference 3</strong><br>Professional Reference<br>Phone: xxx-xxx-xxxx<br>Email: example3@email.com</p>
+        </div>
+      </div>
+      <p class="text-sm text-stone-500 mt-6">
+        Replace the sample contact information above with your actual updated references before submission.
+      </p>
+    </div>
+  </section>
+
+  <!-- Global Citizenship -->
+  <section id="global-citizenship" class="section-pad bg-white">
+    <div class="max-w-5xl mx-auto px-6">
+      <div class="section-header">
+        <span class="section-label">Community Awareness</span>
+        <h2 class="section-title">Global Citizenship</h2>
+      </div>
+      <div class="mt-8 bg-stone-50 rounded-2xl shadow-sm p-8">
+        <p class="leading-8 text-stone-700">
+          This section includes my Global Citizenship group assignment completed in the Mental Health course. Through this assignment, I explored cultural beliefs, values, and practices related to care, diversity, and respectful relationships. This learning helped me better understand the importance of providing inclusive and culturally sensitive care as a Personal Support Worker. It also strengthened my awareness of how different backgrounds and experiences shape the needs of clients and families.
+        </p>
+        <div class="mt-6">
+          <a href="assets/documents/Global_Citizenship_Assignment.pdf" target="_blank" class="btn-primary">View Assignment</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Languages -->
+  <section class="section-pad bg-stone-50">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="section-header">
         <span class="section-label">Communication</span>
         <h2 class="section-title">Languages</h2>
       </div>
       <div class="flex flex-wrap gap-5 mt-10 justify-center">
-        <div class="lang-pill reveal">
+        <div class="lang-pill">
           <span class="text-2xl">🇳🇵</span>
           <div>
             <p class="font-semibold">Nepali</p>
             <p class="text-xs text-stone-400">Mother Tongue</p>
           </div>
         </div>
-        <div class="lang-pill reveal" style="--d:.1s">
+        <div class="lang-pill">
           <span class="text-2xl">🇨🇦</span>
           <div>
             <p class="font-semibold">English</p>
@@ -328,17 +504,16 @@
     </div>
   </section>
 
-  <!-- ─── Contact Form ─── -->
+  <!-- Contact -->
   <section id="contact" class="section-pad bg-stone-900 text-white relative overflow-hidden">
     <div class="contact-orb"></div>
     <div class="max-w-3xl mx-auto px-6 relative z-10">
-      <div class="section-header reveal">
+      <div class="section-header">
         <span class="section-label text-teal-400">Let's Connect</span>
         <h2 class="section-title text-white">Contact Me</h2>
       </div>
 
-      <!-- Contact Info Row -->
-      <div class="grid sm:grid-cols-3 gap-5 mt-10 mb-12 reveal">
+      <div class="grid sm:grid-cols-3 gap-5 mt-10 mb-12">
         <a href="tel:4376610641" class="contact-info-card">
           <span class="text-xl">📞</span>
           <div>
@@ -357,54 +532,21 @@
           <span class="text-xl">📍</span>
           <div>
             <p class="text-xs text-stone-400 uppercase tracking-wider">Location</p>
-            <p class="text-sm font-medium">Ajax, ON · L1S 6S1</p>
+            <p class="text-sm font-medium">Ajax, ON</p>
           </div>
         </div>
       </div>
-
-      <!-- Form -->
-      <form id="contact-form" class="space-y-5 reveal" novalidate>
-        <div class="grid sm:grid-cols-2 gap-5">
-          <div class="form-group">
-            <label for="name" class="form-label">Full Name <span class="text-teal-400">*</span></label>
-            <input type="text" id="name" name="name" class="form-input" placeholder="Your name" required />
-            <span class="form-error" id="name-error"></span>
-          </div>
-          <div class="form-group">
-            <label for="email" class="form-label">Email Address <span class="text-teal-400">*</span></label>
-            <input type="email" id="email" name="email" class="form-input" placeholder="you@example.com" required />
-            <span class="form-error" id="email-error"></span>
-          </div>
-        </div>
-        <div class="form-group">
-          <label for="subject" class="form-label">Subject <span class="text-teal-400">*</span></label>
-          <input type="text" id="subject" name="subject" class="form-input" placeholder="How can I help you?" required />
-          <span class="form-error" id="subject-error"></span>
-        </div>
-        <div class="form-group">
-          <label for="message" class="form-label">Message <span class="text-teal-400">*</span></label>
-          <textarea id="message" name="message" rows="5" class="form-input resize-none" placeholder="Write your message here…" required></textarea>
-          <span class="form-error" id="message-error"></span>
-        </div>
-        <button type="submit" id="submit-btn" class="form-submit w-full">
-          <span id="btn-text">Send Message</span>
-          <span id="btn-spinner" class="hidden">⏳ Sending…</span>
-        </button>
-        <div id="form-success" class="hidden success-banner">
-          ✅ Thank you! Your message has been sent. I'll be in touch soon.
-        </div>
-        <div id="form-error-global" class="hidden error-banner">
-          ⚠️ Something went wrong. Please try again or email me directly.
-        </div>
-      </form>
     </div>
   </section>
 
-  <!-- ─── Footer ─── -->
+  <!-- Footer -->
   <footer class="bg-stone-950 text-stone-500 text-center py-6 text-sm">
-    <p>© <span id="year"></span> Reecha K C · Personal Support Worker · Ajax, ON</p>
+    <p>© <span id="year"></span> Reecha K C · Personal Support Worker E-Portfolio</p>
   </footer>
 
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
   <script src="assets/scripts.js"></script>
 </body>
 </html>

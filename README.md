@@ -176,6 +176,9 @@ See [emailjs.com](https://www.emailjs.com/) for setup instructions. Uncomment th
 
 ---
 
+**Live Portfolio:** [https://reechakc21-oss.github.io/e-portfolio/](https://reechakc21-oss.github.io/e-portfolio/)  
+👉 **Click here to view my website:** [Visit Now](https://reechakc21-oss.github.io/e-portfolio/)
+
 ## Contact
 
 **Reecha K C**
